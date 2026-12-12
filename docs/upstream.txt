@@ -1,0 +1,12 @@
+https://github.com/640-KB/GLaBIOS be256b94fb0b56f73725038a6d9cf7183493054e GNU GENERAL PUBLIC LICENSE
+https://github.com/somhi/PCXT_DeMiSTify 5ba1b602da3890607a8764a26ba7b990d1c5d41b GNU GENERAL PUBLIC LICENSE
+https://github.com/spark2k06/PCXT_MiSTer bd8a78e413eb4f20ddfbff775aedb2c11fb4db8e GNU GENERAL PUBLIC LICENSE
+https://github.com/MicroCoreLabs/Projects 78f3fb0eb230e014f4a53397d8577c3570681b9d
+https://github.com/sipeed/TangPrimer-20K-example e469df4c0c9c41824f405a8515decf24ef1e8e6f
+https://github.com/desaster/openfpga-PCXT b448ddbb37ea47dbc99713a067e3849c29fb421d GNU GENERAL PUBLIC LICENSE
+https://github.com/terenceang/tang-primer-20k-starter 44674c38d9c10a306fe4a5a5ddf9332bad830847 MIT License
+https://github.com/kami4ka/tang_computer 98dc2ada26bd6f8dccfe4bba9b739342a67c4ff9 MIT License
+https://github.com/skiselev/8088_bios ce2ac99f7622853ade69ae26fdf27fe3c27a9a5d
+https://github.com/trabucayre/openFPGALoader a1fd711a71214b829dbedad71a325efe77f0fcf5
+https://github.com/YosysHQ/nextpnr 37888f6a2172f62e36697a886263e3ec82ff42e3
+https://github.com/nand2mario/usb_hid_host 678b0137bd32d1ca99fb2d48865f4eb1df712c4e Apache-2.0

@@ -1,0 +1,11 @@
+PASS reset, carry, zero, segment, odd word, I/O
+PASS line fill, hit, collision, write-through, invalidation
+PASS 120 contended A0000 reads and writes, 1-60 cycles of video contention
+PASS 4000 bursts/frame, DAC, red self-check and alternating 4x pixels
+PASS IRQ1 scan, PPI clear, IRET, PIT IRQ0, speaker           3
+PASS sector read/write, geometry, end of media and backend error
+PASS Shift A, repeat, release, Ctrl Alt Del, up
+PASS activity, stretch, idle and error blink
+PASS 40/80 text, CGA 320/640, bank interleave and black borders
+PASS SD idle clocks and CMD0
+PASS CMD24 payload, CRC16, busy, CMD13, readback and four injected failures

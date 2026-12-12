@@ -1,0 +1,7 @@
+FigTroniX Turbo XT
+C: DOS622.IMG
+
+MS-DOS Version 6.22
+
+Type MENU for help.
+C:\>

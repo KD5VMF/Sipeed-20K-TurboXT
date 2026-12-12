@@ -1,0 +1,15 @@
+Setup violated endpoints 0
+Hold violated endpoints 0
+clk_x1 target MHz 102.041 Fmax MHz 102.13 period margin ns 0.009
+clk_x4 target MHz 400.0 Fmax MHz 2016.128 period margin ns 2.004
+clk target MHz 27.0 Fmax MHz 222.977 period margin ns 32.552
+pix target MHz 74.25 Fmax MHz 74.507 period margin ns 0.046
+usb target MHz 60.002 Fmax MHz 98.384 period margin ns 6.502
+sys target MHz 50.251 Fmax MHz 51.482 period margin ns 0.476
+Logic                       | 8262/20736                          |  40%
+--LUT,ALU,ROM16           | 7338(6507 LUT, 831 ALU, 0 ROM16)    | -
+--Logic Register as FF    | 4677/15552                          |  31%
+IOLOGIC                     | 126/207                             | 61%
+BSRAM                       | 44/46                               | 96%
+DSP                         | 0.5/24                              | 3%
+rPLL          | 2/4           | 50%

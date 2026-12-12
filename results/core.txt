@@ -1,0 +1,15 @@
+OUT 00080 5a
+OUT 00080 a5
+PASS reset, carry, zero, segment, odd word, I/O
+sim/tb.sv:18: $finish called at 51375000 (1ps)
+PASS line fill, hit, collision, write-through, invalidation
+tests/cache.sv:35: $finish called at 5700 (1s)
+PASS 120 contended A0000 reads and writes, 1-60 cycles of video contention
+tests/cache_busy.sv:39: $finish called at 63950 (1s)
+PASS 4000 bursts/frame, DAC, red self-check and alternating 4x pixels
+../../tests/vga13.sv:35: $finish called at 50011507 (1s)
+stage 11 at             21796000
+stage 22 at             40132000
+stage 33 at             46796000
+PASS IRQ1 scan, PPI clear, IRET, PIT IRQ0, speaker           3
+- build/io_tb.sv:25: Verilog $finish

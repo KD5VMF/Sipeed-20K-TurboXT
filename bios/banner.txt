@@ -1,0 +1,5 @@
+========================================
+           FigTroniX Turbo XT
+========================================
+Intel 8088 Compatible FPGA Computer
+Initializing System...

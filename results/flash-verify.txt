@@ -1,0 +1,11 @@
+Full SPI read 27a7dd8b682195d92b8a5f72dca17fcefc60ad66caa81e3de443c3332395f134 CRC32 0x9f84d9b3
+Full SPI read 27a7dd8b682195d92b8a5f72dca17fcefc60ad66caa81e3de443c3332395f134 CRC32 0x9f84d9b3
+Complete passes 2
+IDs ['0b4017', '0b4017']
+Full SPI read 27a7dd8b682195d92b8a5f72dca17fcefc60ad66caa81e3de443c3332395f134 CRC32 0x9f84d9b3
+Full SPI read 27a7dd8b682195d92b8a5f72dca17fcefc60ad66caa81e3de443c3332395f134 CRC32 0x9f84d9b3
+JEDEC 0b4017, idle and unprotected status verified three times
+Verified through sector 0
+All pages verified. Expected complete NOR SHA256 7ff44a8535830dd0e1fccc16d85dd29ec931cb74794c1f41ecfedfced3100fd7
+Full SPI read 7ff44a8535830dd0e1fccc16d85dd29ec931cb74794c1f41ecfedfced3100fd7 CRC32 0xae3b96d1
+Independent direct SPI verification passed for all 8388608 bytes
