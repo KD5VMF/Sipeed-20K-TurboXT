@@ -1,0 +1,3 @@
+nec163
+PASS primes=168 ticks=694620 requests=80215 misses=4
+- ../gw-nec163/../../simulation/nec-cache.sv:42: Verilog $finish

@@ -1,0 +1,28 @@
+JEDEC 0b4017, idle and unprotected status verified three times
+Verified through sector 220
+Verified through sector 210
+Verified through sector 200
+Verified through sector 190
+Verified through sector 180
+Verified through sector 170
+Verified through sector 160
+Verified through sector 150
+Verified through sector 140
+Verified through sector 130
+Verified through sector 120
+Verified through sector 110
+Verified through sector 100
+Verified through sector 90
+Verified through sector 80
+Verified through sector 70
+Verified through sector 60
+Verified through sector 50
+Verified through sector 40
+Verified through sector 30
+Verified through sector 20
+Verified through sector 10
+Verified through sector 0
+All pages verified. Expected complete NOR SHA256 e5af20454f9178e672526ccfc8f36467053292a0f7b39708ce01ab60c5d1e4ec
+Full SPI read e5af20454f9178e672526ccfc8f36467053292a0f7b39708ce01ab60c5d1e4ec CRC32 0x95c76c8a
+Verified entire XT flash
+df06f1c062b7fdb50f099e69fff3e37d49153fad789087021a1af39eb96fd69c  backups/nec15-before-nec163.bin

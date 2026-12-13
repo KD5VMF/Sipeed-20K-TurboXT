@@ -1,0 +1,5 @@
+0D 05.png 000000 0000a3 0cc604 0dbaa5 9b0001 9c00a4 a15003 aaaaaa 555555 5549f6 61ff59 62fffc f04256 f136f7 fcff5b ffffff green pixels 119
+0E 11.png 000000 0000a3 0cc604 0dbaa5 9b0001 9c00a4 a15003 aaaaaa 555555 5549f6 61ff59 62fffc f04256 f136f7 fcff5b ffffff green pixels 121
+10 19.png 000000 0000a3 0cc604 0dbaa5 9b0001 9c00a4 a15003 aaaaaa 555555 5549f6 61ff59 62fffc f04256 f136f7 fcff5b ffffff green pixels 168
+{'0D': 6, '0E': 8, '10': 8}
+PASS HDMI modes 0D 0E 10, 16 colors and green readback marker

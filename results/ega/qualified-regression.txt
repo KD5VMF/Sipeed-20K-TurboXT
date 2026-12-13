@@ -1,0 +1,38 @@
+PASS posted plane stores, instruction hit under write, ordered readback, byte lane
+cachetest.sv:34: $finish called at 5471 (1s)
+OUT 00080 5a
+OUT 00080 a5
+PASS reset, carry, zero, segment, odd word, I/O
+- tb.sv:18: Verilog $finish
+PASS mode 0 count 168 ticks      683998
+- bench_tb.sv:18: Verilog $finish
+stage 11 at                 4124
+stage 22 at                 7292
+stage 33 at                34428
+PASS IRQ1 scan, PPI clear, IRET, PIT IRQ0, speaker           6
+- io_tb.sv:25: Verilog $finish
+OUT 00080 a5
+PASS NEC AAD AAM SET1 NOT1 PUSHA POPA PUSH immediate
+- isa.sv:17: Verilog $finish
+POST 01 cycles=       227 fetch=fe06e
+POST 02 cycles=       593 fetch=fe0da
+POST 03 cycles=       707 fetch=fe0f4
+POST 04 cycles=       911 fetch=fe11e
+POST 05 cycles=   1836121 fetch=fe19a
+POST 06 cycles=   1837817 fetch=fe1c8
+POST 07 cycles=  47062925 fetch=fe1d0
+POST 08 cycles=  47062997 fetch=fe1e0
+POST 09 cycles=  47647765 fetch=fe208
+POST 10 cycles=  47647903 fetch=fe226
+POST 12 cycles=  47649667 fetch=fe24a
+POST 21 cycles=  48656805 fetch=fd32c
+POST 22 cycles=  48802001 fetch=fd3c8
+POST 24 cycles=  49108889 fetch=fd180
+POST 25 cycles=  49370465 fetch=fd236
+POST 30 cycles=  49683231 fetch=ff7f2
+POST 31 cycles=  85153475 fetch=ff9ac
+POST 40 cycles=  85248233 fetch=ff7aa
+POST 43 cycles=  85257883 fetch=ff7ea
+POST 00 cycles=  85258369 fetch=fd424
+POST reached bootstrap
+- post_tb.sv:26: Verilog $finish

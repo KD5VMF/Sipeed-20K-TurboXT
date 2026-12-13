@@ -1,0 +1,9 @@
+nec12
+PASS primes=168 ticks=998932 requests=168390 misses=4
+- ../gw-nec12/../../simulation/nec-cache.sv:42: Verilog $finish
+nec161
+PASS primes=168 ticks=802156 requests=155140 misses=4
+- ../gw-nec161/../../simulation/nec-cache.sv:42: Verilog $finish
+nec162
+PASS primes=168 ticks=694620 requests=80215 misses=4
+- ../gw-nec162/../../simulation/nec-cache.sv:42: Verilog $finish

@@ -1,3 +1,5 @@
+> **8088 archive** · For the current NEC build use the [EGA guide](ega.md). The instructions and measurements below apply to the [original checkout](https://github.com/KD5VMF/Sipeed-20K-TurboXT/tree/1876b4e8c815f43a595aed69e28628c4b16215b6).
+
 # Building Turbo XT
 
 [Home](../README.md) · [Card requirements](storage.md) · [Validation](lab.md)

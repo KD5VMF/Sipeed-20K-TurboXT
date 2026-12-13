@@ -6,6 +6,7 @@ FigTroniX Turbo XT is a KD5VMF hardware integration project. This index distingu
 
 | Project | Contribution and changes |
 |---|---|
+| [Arcade-IremM92 MiSTer](../third_party/nec33/UPSTREAM.md) | V33-derived NEC processor, [GPLv2](../third_party/nec33/LICENSE). Build scripts adapt declarations for Gowin. The [current XT adapter](../rtl/performance/xt_bus.sv) adds prefetch overlap and aligned code pairs. |
 | [Sipeed Tang Primer 20K examples](https://github.com/sipeed/TangPrimer-20K-example/tree/e469df4c0c9c41824f405a8515decf24ef1e8e6f) | DDR3 template, Gowin IP, PLL and PT8211 pin references. Setup fetches the upstream repository locally. The build replaces the example tester and adjusts the PLL. |
 | [PCXT MiSTer](https://github.com/spark2k06/PCXT_MiSTer/tree/bd8a78e413eb4f20ddfbff775aedb2c11fb4db8e) | MCL86 sources, microcode, i8088 wrapper and KF timing, interrupt and PPI components. Setup fetches these at the pinned revision. See upstream file notices and the [chipset notice](../rtl/chipset/LICENSE). |
 | [MicroCore Labs](https://github.com/MicroCoreLabs/Projects/tree/78f3fb0eb230e014f4a53397d8577c3570681b9d) | Original MCL86 processor work. This build uses the PCXT-maintained implementation. |
